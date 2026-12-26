@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Paneer Tikka Masala",
+    "cuisine": "North Indian",
+    "price": 280,
+    "veg": true
+  },
+  {
+    "name": "Dal Makhani",
+    "cuisine": "North Indian",
+    "price": 220,
+    "veg": true
+  },
+  {
+    "name": "Butter Chicken",
+    "cuisine": "North Indian",
+    "price": 320,
+    "veg": false
+  },
+  {
+    "name": "Masala Dosa",
+    "cuisine": "South Indian",
+    "price": 140,
+    "veg": true
+  },
+  {
+    "name": "Idli Sambar Combo",
+    "cuisine": "South Indian",
+    "price": 110,
+    "veg": true
+  },
+  {
+    "name": "Veg Hakka Noodles",
+    "cuisine": "Chinese",
+    "price": 190,
+    "veg": true
+  },
+  {
+    "name": "Chicken Schezwan Rice",
+    "cuisine": "Chinese",
+    "price": 240,
+    "veg": false
+  },
+  {
+    "name": "Margherita Pizza",
+    "cuisine": "Italian",
+    "price": 260,
+    "veg": true
+  },
+  {
+    "name": "Pesto Penne Pasta",
+    "cuisine": "Italian",
+    "price": 290,
+    "veg": true
+  },
+  {
+    "name": "Gujarati Thali",
+    "cuisine": "Gujarati",
+    "price": 250,
+    "veg": true
+  }
+]
